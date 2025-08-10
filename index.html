@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио Глеб - пиксель-арт художника. Креативные работы в стиле 8-bit и ретро графики.">
+    <meta name="keywords" content="пиксель-арт, pixel art, 8-bit, ретро дизайн, портфолио, Глеб">
+    <title>Глеб - Портфолио Пиксель-Арт Художника</title>
+
+    <!-- Подключение Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323:wght@400&display=swap" rel="stylesheet">
+    
+    <!-- Подключение CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/icons/pixel-icon.png">
+</head>
+<body>
+    <!-- Навигационное меню -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="nav">
+                <div class="logo">
+                    <h1 class="logo-text">ГЛЕБ<span class="pixel-dot">.</span>PIXEL</h1>
+                </div>
+                
+                <nav class="navbar" id="navbar">
+                    <ul class="nav-menu" id="nav-menu">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link active">ГЛАВНАЯ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#portfolio" class="nav-link">ПОРТФОЛИО</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#about" class="nav-link">О СЕБЕ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link">КОНТАКТЫ</a>
+                        </li>
+                    </ul>
+                </nav>
+                
+                <!-- Мобильное меню кнопка -->
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Главная секция -->
+    <main>
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h2 class="hero-title">
+                            <span class="pixel-text">ПРИВЕТ!</span><br>
+                            Я <span class="highlight">ГЛЕБ</span><br>
+                            <span class="typewriter" id="typewriter">ПИКСЕЛЬ-АРТ ХУДОЖНИК</span>
+                        </h2>
+                        <p class="hero-description">
+                            Создаю волшебные миры из пикселей.<br>
+                            Ретро-геймдев, 8-bit иллюстрации и креативный дизайн.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#portfolio" class="btn btn-primary pixel-btn">ПОСМОТРЕТЬ РАБОТЫ</a>
+                            <a href="#contact" class="btn btn-secondary pixel-btn">СВЯЗАТЬСЯ СО МНОЙ</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="pixel-avatar">
+                            <div class="avatar-container">
+                                <!-- Пиксельный аватар будет создан через CSS -->
+                                <div class="pixel-art-char"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Анимированный фон -->
+            <div class="hero-bg">
+                <div class="pixel-rain"></div>
+            </div>
+        </section>
+
+        <!-- Портфолио секция -->
+        <section class="portfolio" id="portfolio">
+            <div class="container">
+                <h2 class="section-title">МОИ РАБОТЫ</h2>
+                <p class="section-subtitle">Коллекция лучших пиксель-арт проектов</p>
+                
+                <!-- Фильтры категорий -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">ВСЕ РАБОТЫ</button>
+                    <button class="filter-btn" data-filter="games">ИГРЫ</button>
+                    <button class="filter-btn" data-filter="characters">ПЕРСОНАЖИ</button>
+                    <button class="filter-btn" data-filter="landscapes">ПЕЙЗАЖИ</button>
+                    <button class="filter-btn" data-filter="icons">ИКОНКИ</button>
+                </div>
+                
+                <!-- Галерея работ -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <div class="portfolio-item" data-category="games">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/game1.png" alt="Пиксель-арт игра" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Ретро Платформер</h3>
+                                    <p>2D игра в стиле 16-bit</p>
+                                    <button class="view-btn" data-project="game1">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="characters">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/char1.png" alt="Пиксель-арт персонаж" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Рыцарь-Пиксель</h3>
+                                    <p>Анимированный персонаж</p>
+                                    <button class="view-btn" data-project="char1">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="landscapes">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/landscape1.png" alt="Пиксель-арт пейзаж" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Закат в Пикселях</h3>
+                                    <p>Атмосферный пейзаж</p>
+                                    <button class="view-btn" data-project="landscape1">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="icons">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/icons1.png" alt="Пиксель-арт иконки" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Набор Иконок</h3>
+                                    <p>UI элементы для игр</p>
+                                    <button class="view-btn" data-project="icons1">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="games">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/game2.png" alt="Пиксель-арт игра" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Космический Шутер</h3>
+                                    <p>Аркадная игра в стиле 80-х</p>
+                                    <button class="view-btn" data-project="game2">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="characters">
+                        <div class="portfolio-image">
+                            <img src="img/pixel-art/char2.png" alt="Пиксель-арт персонаж" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <div class="portfolio-info">
+                                    <h3>Пиксель-Маг</h3>
+                                    <p>Волшебник с анимацией заклинаний</p>
+                                    <button class="view-btn" data-project="char2">ПОСМОТРЕТЬ</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О себе секция -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">О СЕБЕ</h2>
+                        <p class="about-description">
+                            Привет! Меня зовут Глеб, и я профессиональный пиксель-арт художник. 
+                            Уже более 5 лет создаю уникальные визуальные миры в стиле ретро-геймдев. 
+                            Моя страсть — это превращение идей в пиксельную магию.
+                        </p>
+                        
+                        <div class="skills">
+                            <h3 class="skills-title">МОИ НАВЫКИ</h3>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <div class="skill-icon">🎮</div>
+                                    <h4>ГЕЙМДЕВ</h4>
+                                    <p>Спрайты, тайлсеты, UI для игр</p>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">🎨</div>
+                                    <h4>ИЛЛЮСТРАЦИЯ</h4>
+                                    <p>Персонажи, пейзажи, концепт-арт</p>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">⚡</div>
+                                    <h4>АНИМАЦИЯ</h4>
+                                    <p>Покадровая анимация персонажей</p>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-icon">🖥️</div>
+                                    <h4>UI/UX ДИЗАЙН</h4>
+                                    <p>Интерфейсы в пиксельном стиле</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="tools">
+                            <h3 class="tools-title">ИНСТРУМЕНТЫ</h3>
+                            <div class="tools-list">
+                                <span class="tool-tag">Aseprite</span>
+                                <span class="tool-tag">Photoshop</span>
+                                <span class="tool-tag">PyxelEdit</span>
+                                <span class="tool-tag">GraphicsGale</span>
+                                <span class="tool-tag">Construct3</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="150">0</div>
+                            <div class="stat-label">ПРОЕКТОВ</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">КЛИЕНТОВ</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="5">0</div>
+                            <div class="stat-label">ЛЕТ ОПЫТА</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-count="24">0</div>
+                            <div class="stat-label">ЧАСА В СУТКИ</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты секция -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <h2 class="section-title">СВЯЗАТЬСЯ СО МНОЙ</h2>
+                <p class="section-subtitle">Готов воплотить ваши идеи в пиксельную реальность</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>КОНТАКТНАЯ ИНФОРМАЦИЯ</h3>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>gleb.pixel@example.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">💬</div>
+                            <div class="contact-details">
+                                <h4>Telegram</h4>
+                                <p>@gleb_pixel_art</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">🎮</div>
+                            <div class="contact-details">
+                                <h4>Discord</h4>
+                                <p>GlebPixel#1234</p>
+                            </div>
+                        </div>
+                        
+                        <div class="social-links">
+                            <h4>СОЦИАЛЬНЫЕ СЕТИ</h4>
+                            <div class="social-icons">
+                                <a href="#" class="social-link" target="_blank">
+                                    <span class="social-icon">📷</span>
+                                    Instagram
+                                </a>
+                                <a href="#" class="social-link" target="_blank">
+                                    <span class="social-icon">🐦</span>
+                                    Twitter
+                                </a>
+                                <a href="#" class="social-link" target="_blank">
+                                    <span class="social-icon">🎨</span>
+                                    Behance
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contact-form">
+                        <h3>НАПИСАТЬ МНЕ</h3>
+                        <div class="form-group">
+                            <label for="name">ВАШ ИМЯ *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">EMAIL *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">ТЕМА</label>
+                            <input type="text" id="subject" name="subject">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">СООБЩЕНИЕ *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary pixel-btn">ОТПРАВИТЬ СООБЩЕНИЕ</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2025 Глеб. Все права защищены. Создано с ♥ и множеством пикселей.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Пользовательское соглашение</a>
+                    <a href="#" class="footer-link">Конфиденциальность</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для просмотра работ -->
+    <div class="modal" id="portfolio-modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Контент модального окна будет добавлен через JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="scroll-top" id="scroll-top">
+        <span class="scroll-arrow">↑</span>
+    </button>
+
+    <!-- Подключение JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
